@@ -58,3 +58,11 @@ La carte Google dépose des cookies : il faudrait alors ajouter un bandeau de co
 Un simple lien « Voir sur Google Maps » évite ce problème.
 
 Le dossier peut être déposé tel quel sur n'importe quel hébergeur (Netlify, Vercel, GitHub Pages, OVH, Hostinger…).
+
+## Discrétion du fondateur
+Le fondateur souhaite rester discret : le site parle uniquement au nom de LE BELIER TRANSPORT.
+- Ne pas ajouter de nom, de photo, de citation signée ni de parcours personnel (accueil, À propos).
+- Seule mention nominative : le directeur de la publication dans `mentions-legales.html` (obligation légale).
+- Adresse : utiliser une adresse de domiciliation, pas le domicile. Pas de carte Google Maps.
+- E-mail générique (`contact@…`) et numéro professionnel.
+- Nom de domaine : activer la protection des données du propriétaire (WHOIS) chez le registraire.
