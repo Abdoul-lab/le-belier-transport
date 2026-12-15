@@ -101,13 +101,12 @@ p { margin: 0 0 1em; }
 .nav { display: flex; align-items: center; justify-content: space-between; height: 76px; }
 .logo { display: flex; align-items: center; gap: 12px; text-decoration: none; }
 .logo__mark {
-  width: 44px; height: 44px; border-radius: 50%;
-  background: var(--navy); color: var(--gold-light);
+  width: 44px; height: 44px; border-radius: 10px;
+  background: var(--navy); color: var(--gold);
   display: grid; place-items: center;
-  font-family: "Playfair Display", Georgia, serif; font-weight: 700; font-size: 1.05rem;
-  border: 2px solid var(--gold);
   flex-shrink: 0;
 }
+.logo__mark svg { display: block; }
 .logo__text { display: flex; flex-direction: column; line-height: 1.1; }
 .logo__name { font-family: "Playfair Display", Georgia, serif; font-weight: 700; font-size: 1.15rem; color: var(--navy); letter-spacing: 0.04em; }
 .logo__tag { font-size: 0.68rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold); font-weight: 600; }
